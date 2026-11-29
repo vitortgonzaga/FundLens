@@ -1,0 +1,17 @@
+[project]
+name = "fundlens"
+version = "0.1.0"
+description = "Data engineering project on CVM open data about Brazilian investment funds."
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+
+# Dependencies live in requirements.in / requirements-dev.in and are locked
+# with pip-compile (see docs/decisions/0002-gerenciador-de-pacotes.md).
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py314"
+src = ["src", "tests"]
