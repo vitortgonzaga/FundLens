@@ -15,3 +15,9 @@ data/
 .DS_Store
 .idea/
 .vscode/
+
+# Personal study and planning material (kept local, not part of the public repo)
+AGENTS.md
+docs/PLANO.md
+docs/MERCADO.md
+docs/fases/
