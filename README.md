@@ -2,7 +2,7 @@
 
 A data engineering project built on Brazilian open data about investment funds (CVM).
 
-> **Status:** planning. Nothing is implemented yet. This README will grow with each phase.
+> **Status:** Phase 0 in progress (environment and data exploration). No pipeline yet. This README grows with each phase.
 
 ## Problem
 
@@ -36,8 +36,6 @@ and treats data quality as a first-class feature.
 | 5 | Quality, anomalies and dashboard |
 | 6 | Cloud deployment (optional) |
 
-Details in [`docs/PLANO.md`](docs/PLANO.md) (Portuguese).
-
 ## Data source
 
 [CVM Open Data Portal](https://dados.cvm.gov.br/), licensed under the
@@ -47,11 +45,21 @@ Open Data Commons Open Database License (ODbL). Datasets used:
 - Fund registry (Informação Cadastral): `dados.cvm.gov.br/dataset/fi-cad`
 
 Raw and generated data are not committed to this repository.
+Notes on each dataset (file format, grain, natural key, columns, open questions) are in
+[`docs/dados/`](docs/dados/) (Portuguese).
 
 ## How to run
 
-To be written in Phase 1.
+Requires Python 3.14 and bash (macOS or Linux).
+
+```bash
+./scripts/setup.sh
+```
+
+The script checks the Python version, creates `.venv`, syncs it with the lockfile
+(`requirements-dev.txt`), runs the linter (Ruff) and the tests (pytest).
+The ingestion command comes in Phase 1.
 
 ## Decisions
 
-Architecture decisions are recorded in [`docs/decisions/`](docs/decisions/).
+Architecture decisions are recorded in [`docs/decisions/`](docs/decisions/) (Portuguese).
