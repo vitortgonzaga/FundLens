@@ -30,3 +30,9 @@ que outras ferramentas escondem.
 - Mais uma ferramenta: para mudar uma versão, é preciso editar o `requirements.in` e rodar
   `pip-compile` de novo. Esquecer disso deixa o lock desatualizado.
 - Mais passos manuais no setup, que precisam entrar no comando único.
+
+## Nota (2026-11-29)
+
+O `requirements.in` já traz o pandas, usado só pelo teste trivial do ambiente. É **provisório**:
+a biblioteca de DataFrame (pandas, Polars ou só SQL via DuckDB) ainda vai ser decidida em um ADR
+próprio. Se a escolha for outra, o pandas sai do `requirements.in` e o lock é gerado de novo.
